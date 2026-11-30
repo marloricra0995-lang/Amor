@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tenemos que hablar...</title>
+<title>Una cosita... ❤️</title>
 
 <style>
 * {
@@ -17,8 +17,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: radial-gradient(circle at top, #292938, #0c0c12);
-    color: #f5f5f5;
+    background: radial-gradient(circle at top, #402033, #100b16);
+    color: white;
     font-family: Arial, sans-serif;
     overflow-x: hidden;
 }
@@ -27,22 +27,24 @@ main {
     width: 90%;
     max-width: 450px;
     padding: 35px 25px;
-    background: #181820;
-    border: 1px solid #34343e;
-    border-radius: 24px;
+    background: #201722;
+    border: 1px solid #593348;
+    border-radius: 25px;
     text-align: center;
-    box-shadow: 0 20px 60px #0006;
+    box-shadow: 0 0 40px #ff408125;
+    position: relative;
+    z-index: 2;
 }
 
 #emoji {
-    font-size: 75px;
+    font-size: 85px;
     margin: 20px;
-    animation: flotar 3s infinite ease-in-out;
+    animation: latido 1.5s infinite;
 }
 
 small {
-    color: #9696a5;
-    letter-spacing: 3px;
+    color: #d19ab4;
+    letter-spacing: 2px;
     font-size: 11px;
 }
 
@@ -52,20 +54,20 @@ h1 {
 }
 
 p {
-    color: #b9b9c5;
-    line-height: 1.8;
-    font-size: 16px;
+    color: #e3cbd8;
+    line-height: 1.7;
+    font-size: 17px;
 }
 
 button {
     border: none;
-    border-radius: 12px;
-    padding: 15px 25px;
+    border-radius: 15px;
+    padding: 15px 30px;
     margin: 7px;
     font-size: 16px;
     font-weight: bold;
-    background: #e4e4ec;
-    color: #17171f;
+    background: #e84b7b;
+    color: white;
     cursor: pointer;
     transition: .2s;
 }
@@ -75,13 +77,12 @@ button:active {
 }
 
 .no {
-    background: #30303d;
-    color: white;
+    background: #493342;
 }
 
 .progreso {
-    height: 4px;
-    background: #30303d;
+    height: 5px;
+    background: #493342;
     border-radius: 10px;
     overflow: hidden;
     margin-bottom: 25px;
@@ -90,13 +91,13 @@ button:active {
 #barra {
     width: 0%;
     height: 100%;
-    background: #a6a0e8;
+    background: #ff6699;
     transition: width .5s;
 }
 
-@keyframes flotar {
-    0%,100% {transform: translateY(0)}
-    50% {transform: translateY(-10px)}
+@keyframes latido {
+    0%,100% {transform: scale(1)}
+    50% {transform: scale(1.15)}
 }
 
 @keyframes aparecer {
@@ -114,27 +115,34 @@ button:active {
     animation: aparecer .5s ease;
 }
 
-.particula {
+.corazon {
     position: fixed;
+    bottom: -40px;
     pointer-events: none;
-    animation: caer 3s linear forwards;
+    animation: subir 7s linear forwards;
 }
 
-@keyframes caer {
-    from {
-        transform: translateY(-30px) rotate(0);
+@keyframes subir {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
     }
-    to {
-        transform: translateY(110vh) rotate(360deg);
+    20% {
+        opacity: .8;
+    }
+    100% {
+        transform: translateY(-120vh) rotate(30deg);
         opacity: 0;
     }
 }
+
 </style>
 </head>
 
 <body>
 
 <main>
+
 <div class="progreso">
     <div id="barra"></div>
 </div>
@@ -142,8 +150,11 @@ button:active {
 <small id="contador">ANTES DE QUE ME BLOQUEES...</small>
 
 <div id="contenido">
+
     <div id="emoji">👀</div>
+
     <h1 id="pregunta">Tenemos que hablar.</h1>
+
     <p id="mensaje">
         Tranquila, no es un examen.
         Aunque probablemente desapruebe.
@@ -152,6 +163,7 @@ button:active {
     <div id="botones">
         <button onclick="mostrar()">A ver...</button>
     </div>
+
 </div>
 </main>
 
@@ -162,7 +174,7 @@ const preguntas = [
 [
     "¿Sigues molesta conmigo?",
     "Bueno, me lo merezco.",
-    "Vamos progresando.",
+    "Vamos progresando. ❤️",
     "😬"
 ],
 
@@ -174,17 +186,17 @@ const preguntas = [
 ],
 
 [
-    "¿Me extrañas aunque sea un poquito?",
-    "Yo también te extraño, bastante.",
-    "Auch. Directo al orgullo.",
+    "¿Me extrañas?",
+    "Yo también te extraño. ❤️",
+    "Auch, directo al orgullo.",
     "👀"
 ],
 
 [
-    "¿Te gustaría escuchar mis disculpas?",
-    "Gracias. Esta vez sin excusas.",
-    "Está bien, respetaré tu espacio.",
-    "🤝"
+    "¿Todavía me quieres?",
+    "Yo también te quiero, tontita. ❤️",
+    "Mi corazón acaba de sufrir un cortocircuito.",
+    "🥹"
 ],
 
 [
@@ -195,24 +207,31 @@ const preguntas = [
 ],
 
 [
-    "¿Aceptarías un abrazo?",
-    "Perfecto. Queda pendiente.",
-    "Entendido. Abrazo en lista de espera.",
+    "¿Me darías un abrazo?",
+    "Perfecto, queda pendiente. ❤️",
+    "Abrazo en lista de espera.",
     "🫂"
 ],
 
 [
-    "¿Podemos hablar y arreglar las cosas?",
-    "Quiero escucharte y hacerlo mejor.",
-    "Entiendo. No quiero apresurarte.",
-    "💬"
+    "¿Me amas?",
+    "Yo también te amo. ❤️",
+    "Procederé a mirar al techo dramáticamente.",
+    "❤️"
+],
+
+[
+    "¿Podemos arreglar las cosas?",
+    "Quiero hacerlo mejor contigo.",
+    "Entiendo, respetaré tu tiempo.",
+    "🤝"
 ],
 
 [
     "Y finalmente... ¿me perdonas?",
-    "Gracias. Ahora me toca demostrarlo.",
-    "Lo entiendo. No tienes que perdonarme ahora.",
-    "😶"
+    "Gracias, ahora me toca demostrarlo. ❤️",
+    "Lo entiendo. Tómate tu tiempo.",
+    "🥺"
 ]
 
 ];
@@ -235,7 +254,7 @@ function animar() {
 
 function mostrar() {
 
-    if(i >= preguntas.length) {
+    if (i >= preguntas.length) {
         finalizar();
         return;
     }
@@ -248,10 +267,10 @@ function mostrar() {
 
     q.textContent = preguntas[i][0];
     e.textContent = preguntas[i][3];
-    m.textContent = "Sin mentir.";
+    m.textContent = "Responde con sinceridad.";
 
     b.innerHTML = `
-        <button onclick="responder(true)">Sí</button>
+        <button onclick="responder(true)">Sí ❤️</button>
         <button class="no" onclick="responder(false)">No</button>
     `;
 
@@ -261,12 +280,18 @@ function mostrar() {
 function responder(si) {
 
     q.textContent = preguntas[i][si ? 1 : 2];
-    e.textContent = si ? "😌" : "🫠";
+    e.textContent = si ? "❤️" : "🫠";
     m.textContent = "";
 
     b.innerHTML = `
-        <button onclick="siguiente()">Siguiente</button>
+        <button onclick="siguiente()">Continuar</button>
     `;
+
+    if (si) {
+        for (let j=0; j<15; j++) {
+            crearCorazon();
+        }
+    }
 
     animar();
 }
@@ -282,28 +307,31 @@ function finalizar() {
 
     e.textContent = "❤️";
 
-    q.textContent = "Perdón.";
+    q.textContent = "Perdón, amor.";
 
     m.textContent =
-        "Sé que la cagué. No voy a inventar excusas ni hacerme la víctima. Me importas y no quiero que estemos mal. Perdón por lo que hice. Quiero arreglar las cosas contigo y demostrarte que puedo hacerlo mejor. No espero que esta página solucione todo, pero quería empezar por disculparme. Te amo.";
+        "Perdón por mis errores. No quiero que estemos mal. Te amo y quiero demostrarte que puedo hacerlo mejor. ❤️";
 
     b.innerHTML = `
         <button onclick="terminar()">Una última cosa...</button>
     `;
 
     animar();
+
+    for (let j=0; j<30; j++) {
+        crearCorazon();
+    }
 }
 
 function terminar() {
 
-    contador.textContent = "FIN DEL COMUNICADO";
+    contador.textContent = "SOLO ESO";
 
-    e.textContent = "🫶";
+    e.textContent = "❤️";
 
-    q.textContent = "Gracias por llegar hasta aquí.";
+    q.textContent = "Te amo, tontita. ❤️";
 
-    m.textContent =
-        "Ahora sí, dejo de hacer páginas web y empiezo a arreglar las cosas como corresponde.";
+    m.textContent = "";
 
     b.innerHTML = `
         <button onclick="location.reload()">Volver al inicio</button>
@@ -311,27 +339,41 @@ function terminar() {
 
     animar();
 
-    for(let j=0; j<35; j++) {
-
-        const p = document.createElement("span");
-
-        p.className = "particula";
-
-        p.textContent =
-            ["✦","♡","·"][Math.floor(Math.random()*3)];
-
-        p.style.left = Math.random()*100+"%";
-        p.style.top = "-30px";
-        p.style.color = "#a6a0e8";
-        p.style.fontSize = (10+Math.random()*20)+"px";
-        p.style.animationDelay = Math.random()*2+"s";
-
-        document.body.appendChild(p);
-
-        setTimeout(()=>p.remove(),6000);
+    for (let j=0; j<60; j++) {
+        crearCorazon();
     }
 }
 
+function crearCorazon() {
+
+    const p = document.createElement("span");
+
+    p.className = "corazon";
+
+    const corazones = ["❤️","💗","💕","♡"];
+
+    p.textContent =
+        corazones[Math.floor(Math.random()*corazones.length)];
+
+    p.style.left = Math.random()*100+"%";
+
+    p.style.fontSize =
+        (12+Math.random()*25)+"px";
+
+    p.style.animationDuration =
+        (4+Math.random()*5)+"s";
+
+    p.style.animationDelay =
+        Math.random()*2+"s";
+
+    document.body.appendChild(p);
+
+    setTimeout(()=>p.remove(),12000);
+}
+
+setInterval(crearCorazon,700);
+
 </script>
+
 </body>
 </html>
